@@ -82,13 +82,9 @@ justify-content: center;
     justify-content: center;
     height: 60px;
     width: 130px;
-    transition: all 0.2s ease-in-out;
-    cursor: pointer;
+    
 }
-.btn-search:hover{
-    transform: scale(110%);
 
-}
 
 
 .caixa-elementos-banner{

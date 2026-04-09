@@ -68,11 +68,7 @@ li {
     cursor: pointer;
     padding: 10px 15px;
     border-radius: 200px;
-    transition: all 0.2s ease-in-out;
-    cursor: pointer;
+    
 }
 
-.texto-login:hover {
-    transform: scale(110%);
-}
 
